@@ -4,6 +4,8 @@ Une ligne par recette, la plus récente en haut : date, identifiant, titre, cat�
 
 Catalogue de départ (6 octobre 2026) : 24 recettes, voir `lib/catalog.ts`.
 
+- 2026-11-30 · `harira-pois-chiches` · Soupe marocaine aux pois chiches et aux lentilles · Soupes · 1,29 € par portion · cuisinier 8/10, relecteur 9/10
+- 2026-11-30 · `salade-riz-haricots` · Salade de riz aux haricots rouges et au maïs · Salades · 1,20 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-16 · `riz-lentilles-oignons` · Riz aux lentilles et aux oignons caramélisés · Bols · 1,06 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-16 · `falafels-four` · Falafels au four, semoule et carottes râpées · Au four · 1,30 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-09 · `coleslaw-pois-chiches` · Coleslaw de chou et de pois chiches · Salades · 1,19 € par portion · cuisinier 8,5/10, relecteur 9/10
