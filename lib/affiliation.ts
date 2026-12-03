@@ -36,7 +36,7 @@ const domaine = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 const cle = (u: URL) => u.host.replace(/^www\./, '');
 // Un blog hébergé sur une plateforme (un seul sous-domaine, ex. petitbudget.canalblog.com) n'est pas exclu ; le site de
 // la plateforme et ses adresses techniques (fr., img., p0.storage.…) le restent.
-const RESERVES = new Set(['fr', 'en', 'de', 'es', 'it', 'nl', 'ca', 'be', 'ch', 'blog', 'blogs', 'admin', 'api', 'public-api', 'static', 'media', 'img', 'images', 'cdn', 'files', 'storage', 'stats', 'help', 'support', 'mail', 'shop', 'store', 'dashboard', 'login', 'subscribe', 'wordpress', 'overblog', 'canalblog', 'theme', 'themes', 'widgets', 'pixel']);
+const RESERVES = new Set(['fr', 'en', 'de', 'es', 'it', 'nl', 'ca', 'be', 'ch', 'blog', 'blogs', 'admin', 'api', 'public-api', 'static', 'media', 'img', 'images', 'cdn', 'files', 'storage', 'stats', 'help', 'support', 'mail', 'shop', 'store', 'dashboard', 'login', 'subscribe', 'wordpress', 'overblog', 'canalblog', 'theme', 'themes', 'widgets', 'pixel', 'open', 'reader', 'email', 'app', 'www']);
 const blogHeberge = (d: string, x: string) => {
   if (!plateformes.includes(x) || !d.endsWith(`.${x}`)) return false;
   const sous = d.slice(0, -x.length - 1);
