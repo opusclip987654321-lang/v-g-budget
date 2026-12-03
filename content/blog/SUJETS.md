@@ -21,7 +21,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] cuisiner sans gaspiller le pain dur | Budget | pain perdu salé, croûtons, chapelure, coût
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
-- [ ] repas à emporter au travail pas cher | Budget | cuire le double au dîner, plats qui se mangent froids (taboulé, salade de lentilles, coleslaw), conservation au frais
 - [ ] recette avec ce qu'on a dans le placard | Budget | dîners avec conserves, légumes secs, riz et pâtes ; fonction « ingrédients déjà à la maison » ; angle cuisine, différent de /blog/liste-courses-de-base
 - [ ] steak végétal maison pas cher | Recettes | galettes de lentilles et falafels maison, coût par portion (relier /blog/remplacer-la-viande-pas-cher)
 - [ ] recettes avec des petits pois surgelés | Recettes | soupe, riz sauté, semoule, pâtes aux champignons, bol de riz : coût du sachet et par portion | hiver-printemps
@@ -65,3 +64,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] repas pas cher pour une personne (idée repas pour 1 personne, cuisiner pour une personne seule, dîner pour 1 personne, faire les courses pour une personne) | Budget | publié 2026-11-30 → /blog/repas-pas-cher-une-personne
 - [x] falafels maison au four (falafel au four, falafel pois chiches en boîte, falafel sans friteuse, pourquoi mes falafels s’effritent) | Recettes | publié 2026-12-01 → /blog/falafel-au-four
 - [x] dahl de lentilles corail (dahl lentilles corail lait de coco, dahl épinards, faut-il faire tremper les lentilles corail, dahl avec quoi manger) | Recettes | publié 2026-12-02 → /blog/dahl-lentilles-corail
+- [x] repas à emporter au travail pas cher (idée repas froid à emporter au travail, lunch box pas chère, lunch box végétarienne, comment garder sa lunch box au frais) | Budget | publié 2026-12-03 → /blog/repas-a-emporter-travail
