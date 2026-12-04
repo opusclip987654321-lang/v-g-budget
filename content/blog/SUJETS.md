@@ -23,7 +23,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] recette avec ce qu'on a dans le placard | Budget | dîners avec conserves, légumes secs, riz et pâtes ; fonction « ingrédients déjà à la maison » ; angle cuisine, différent de /blog/liste-courses-de-base
 - [ ] steak végétal maison pas cher | Recettes | galettes de lentilles et falafels maison, coût par portion (relier /blog/remplacer-la-viande-pas-cher)
-- [ ] recettes avec des petits pois surgelés | Recettes | soupe, riz sauté, semoule, pâtes aux champignons, bol de riz : coût du sachet et par portion | hiver-printemps
 - [ ] dîner entre amis végétarien pas cher | Recettes | plats à partager à 6, préparés à l'avance (hachis de lentilles, curry, falafels), coût par portion | janvier-février
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
 
@@ -65,3 +64,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] falafels maison au four (falafel au four, falafel pois chiches en boîte, falafel sans friteuse, pourquoi mes falafels s’effritent) | Recettes | publié 2026-12-01 → /blog/falafel-au-four
 - [x] dahl de lentilles corail (dahl lentilles corail lait de coco, dahl épinards, faut-il faire tremper les lentilles corail, dahl avec quoi manger) | Recettes | publié 2026-12-02 → /blog/dahl-lentilles-corail
 - [x] repas à emporter au travail pas cher (idée repas froid à emporter au travail, lunch box pas chère, lunch box végétarienne, comment garder sa lunch box au frais) | Budget | publié 2026-12-03 → /blog/repas-a-emporter-travail
+- [x] recettes avec des petits pois surgelés (recette petits pois surgelés, que faire avec des petits pois surgelés, faut-il décongeler les petits pois surgelés, temps de cuisson petits pois surgelés) | Recettes | publié 2026-12-04 → /blog/recettes-petits-pois-surgeles
