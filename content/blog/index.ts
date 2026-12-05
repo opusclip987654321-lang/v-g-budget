@@ -45,6 +45,7 @@ import falafelAuFour from './articles/falafel-au-four';
 import dahlLentillesCorail from './articles/dahl-lentilles-corail';
 import repasAEmporterTravail from './articles/repas-a-emporter-travail';
 import recettesPetitsPoisSurgeles from './articles/recettes-petits-pois-surgeles';
+import recettePlacard from './articles/recette-placard';
 
 // Articles du blog : un fichier par article dans ./articles (les 9 premiers datent du 7 octobre 2026),
 // illustration dans public/images/blog/<slug>.svg et .jpg. Ajouter chaque nouvel article à la fin de la liste.
@@ -97,4 +98,5 @@ export const dailyArticles: Article[] = [
   dahlLentillesCorail,
   repasAEmporterTravail,
   recettesPetitsPoisSurgeles,
+  recettePlacard,
 ];
