@@ -22,7 +22,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] steak végétal maison pas cher | Recettes | galettes de lentilles et falafels maison, coût par portion (relier /blog/remplacer-la-viande-pas-cher)
-- [ ] dîner entre amis végétarien pas cher | Recettes | plats à partager à 6, préparés à l'avance (hachis de lentilles, curry, falafels), coût par portion | janvier-février
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
 
 ## Publiés
@@ -65,3 +64,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] repas à emporter au travail pas cher (idée repas froid à emporter au travail, lunch box pas chère, lunch box végétarienne, comment garder sa lunch box au frais) | Budget | publié 2026-12-03 → /blog/repas-a-emporter-travail
 - [x] recettes avec des petits pois surgelés (recette petits pois surgelés, que faire avec des petits pois surgelés, faut-il décongeler les petits pois surgelés, temps de cuisson petits pois surgelés) | Recettes | publié 2026-12-04 → /blog/recettes-petits-pois-surgeles
 - [x] recette avec ce qu’on a dans le placard (recette fond de placard végétarien, quoi manger quand le frigo est vide, que faire avec une boîte de pois chiches, conserve date dépassée DDM) | Budget | publié 2026-12-05 → /blog/recette-placard
+- [x] dîner entre amis végétarien pas cher (repas entre amis pas cher, repas végétarien pour 6 personnes, plat végétarien à préparer la veille, quantité par personne) | Recettes | publié 2026-12-06 → /blog/diner-entre-amis-vegetarien
