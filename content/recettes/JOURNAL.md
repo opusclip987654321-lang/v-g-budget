@@ -4,6 +4,8 @@ Une ligne par recette, la plus récente en haut : date, identifiant, titre, cat�
 
 Catalogue de départ (6 octobre 2026) : 24 recettes, voir `lib/catalog.ts`.
 
+- 2026-12-07 · `cassoulet-vegetal` · Cassoulet végétal aux haricots blancs · Mijotés · 1,25 € par portion · cuisinier 8/10, relecteur 9/10
+- 2026-12-07 · `poelee-forestiere-lentilles` · Poêlée forestière de lentilles et de pommes de terre · Poêlées · 1,34 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-30 · `harira-pois-chiches` · Soupe marocaine aux pois chiches et aux lentilles · Soupes · 1,29 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-30 · `salade-riz-haricots` · Salade de riz aux haricots rouges et au maïs · Salades · 1,20 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-11-16 · `riz-lentilles-oignons` · Riz aux lentilles et aux oignons caramélisés · Bols · 1,06 € par portion · cuisinier 8/10, relecteur 9/10
