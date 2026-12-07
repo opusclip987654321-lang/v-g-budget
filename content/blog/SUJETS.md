@@ -14,7 +14,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] épicerie pas chère au Québec | Budget | prix en dollars du site (voir /quebec), « souper » | Québec
 - [ ] fruits et légumes de janvier | Saisons | calendrier du mois | fin décembre-janvier
 - [ ] résolutions : manger mieux sans dépenser plus | Budget | idées simples pour janvier | fin décembre-janvier
-- [ ] recettes de haricots rouges pas chères | Recettes | chili, wraps, salade, coût par portion (seulement 2 recettes aux haricots rouges au catalogue : attendre d'en avoir plus ; ne pas reprendre la requête « haricots blancs », déjà publiée)
 - [ ] pois cassés : recettes pas chères | Recettes | soupe et purée, prix au kilo, cuisson sans trempage | hiver
 - [ ] gratin de légumes sans viande pas cher | Recettes | légumes d'hiver, béchamel simple, coût par portion | hiver
 - [ ] soupe de lentilles corail | Recettes | recette de base, variantes, prix de la portion | hiver
@@ -65,3 +64,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] recettes avec des petits pois surgelés (recette petits pois surgelés, que faire avec des petits pois surgelés, faut-il décongeler les petits pois surgelés, temps de cuisson petits pois surgelés) | Recettes | publié 2026-12-04 → /blog/recettes-petits-pois-surgeles
 - [x] recette avec ce qu’on a dans le placard (recette fond de placard végétarien, quoi manger quand le frigo est vide, que faire avec une boîte de pois chiches, conserve date dépassée DDM) | Budget | publié 2026-12-05 → /blog/recette-placard
 - [x] dîner entre amis végétarien pas cher (repas entre amis pas cher, repas végétarien pour 6 personnes, plat végétarien à préparer la veille, quantité par personne) | Recettes | publié 2026-12-06 → /blog/diner-entre-amis-vegetarien
+- [x] recettes de haricots rouges pas chères (recette haricots rouges en boîte, que faire avec des haricots rouges en boîte, faut-il rincer les haricots rouges en conserve, haricots rouges crus toxiques) | Recettes | publié 2026-12-07 → /blog/recettes-haricots-rouges
