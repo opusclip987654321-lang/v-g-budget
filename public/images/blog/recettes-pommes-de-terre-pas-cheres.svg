@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675"><rect width="1200" height="675" fill="#f1f6ee"/><rect x="90" y="140" width="1020" height="480" rx="40" fill="#e8f0e9"/>
+<!-- Table -->
+<rect x="130" y="490" width="940" height="60" rx="28" fill="#c98a4b"/><rect x="130" y="530" width="940" height="20" rx="10" fill="#a8713a"/>
+<!-- Filet de pommes de terre -->
+<g transform="translate(260 490)"><path d="M-110 0 q-20 -120 30 -200 h160 q50 80 30 200 z" fill="#f2994a" opacity=".25"/>
+<g fill="#d9a85b"><ellipse cx="-55" cy="-40" rx="46" ry="36"/><ellipse cx="40" cy="-38" rx="50" ry="38"/><ellipse cx="-10" cy="-100" rx="48" ry="36"/><ellipse cx="-60" cy="-150" rx="38" ry="30"/><ellipse cx="45" cy="-140" rx="42" ry="32"/></g>
+<g fill="#b9853f"><circle cx="-70" cy="-48" r="4"/><circle cx="30" cy="-30" r="4"/><circle cx="-20" cy="-110" r="4"/><circle cx="55" cy="-150" r="4"/><circle cx="-50" cy="-158" r="4"/></g>
+<g fill="none" stroke="#f2994a" stroke-width="5"><path d="M-110 0 q-20 -120 30 -200"/><path d="M110 0 q20 -120 -30 -200"/><path d="M-100 -60 h200"/><path d="M-104 -130 h208"/><path d="M-40 -200 v200"/><path d="M40 -200 v200"/></g>
+<rect x="-90" y="-214" width="180" height="22" rx="11" fill="#eb5757"/></g>
+<!-- Plat de hachis -->
+<g transform="translate(565 470)"><rect x="-190" y="-70" width="380" height="90" rx="30" fill="#ffffff"/><rect x="-170" y="-78" width="340" height="40" rx="20" fill="#f6d79a"/>
+<g fill="#e0b35f"><ellipse cx="-110" cy="-66" rx="26" ry="8"/><ellipse cx="-30" cy="-72" rx="30" ry="8"/><ellipse cx="60" cy="-64" rx="28" ry="8"/><ellipse cx="130" cy="-70" rx="22" ry="7"/></g>
+<rect x="-170" y="-40" width="340" height="18" fill="#8a5a3a"/><g fill="#27ae60"><circle cx="-60" cy="-82" r="6"/><circle cx="20" cy="-86" r="6"/><circle cx="100" cy="-80" r="6"/></g></g>
+<g fill="none" stroke="#b8d9b0" stroke-width="8" stroke-linecap="round"><path d="M515 360 q-14 -24 0 -48 t0 -48"/><path d="M605 360 q-14 -24 0 -48 t0 -48"/></g>
+<!-- Poele de pommes de terre et chou -->
+<g transform="translate(925 494)"><rect x="110" y="-48" width="64" height="20" rx="10" fill="#174c38"/><ellipse cx="0" cy="-40" rx="130" ry="36" fill="#174c38"/><ellipse cx="0" cy="-44" rx="112" ry="26" fill="#2f5d4a"/>
+<g fill="#e9c46a"><rect x="-80" y="-56" width="26" height="20" rx="6"/><rect x="-30" y="-46" width="26" height="20" rx="6"/><rect x="20" y="-60" width="26" height="20" rx="6"/><rect x="60" y="-44" width="24" height="18" rx="6"/></g>
+<g fill="#8fd18f"><path d="M-60 -40 q20 -16 40 0"/><path d="M0 -50 q20 -14 40 0"/><path d="M40 -34 q16 -12 32 0"/></g>
+<g fill="#f6efd8"><ellipse cx="-40" cy="-62" rx="12" ry="7"/><ellipse cx="80" cy="-58" rx="12" ry="7"/></g></g>
+<ellipse cx="600" cy="625" rx="420" ry="12" fill="#174c38" opacity=".06"/>
+<g><rect x="60" y="56" rx="22" height="44" width="132" fill="#174c38"/><text x="82" y="86" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="22" font-weight="700" fill="#d7f369">Recettes</text></g>
+</svg>
