@@ -17,7 +17,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] pois cassés : recettes pas chères | Recettes | soupe et purée, prix au kilo, cuisson sans trempage | hiver
 - [ ] gratin de légumes sans viande pas cher | Recettes | légumes d'hiver, béchamel simple, coût par portion | hiver
 - [ ] soupe de lentilles corail | Recettes | recette de base, variantes, prix de la portion | hiver
-- [ ] cuisiner sans gaspiller le pain dur | Budget | pain perdu salé, croûtons, chapelure, coût
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] steak végétal maison pas cher | Recettes | galettes de lentilles et falafels maison, coût par portion (relier /blog/remplacer-la-viande-pas-cher)
@@ -66,3 +65,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] dîner entre amis végétarien pas cher (repas entre amis pas cher, repas végétarien pour 6 personnes, plat végétarien à préparer la veille, quantité par personne) | Recettes | publié 2026-12-06 → /blog/diner-entre-amis-vegetarien
 - [x] recettes de haricots rouges pas chères (recette haricots rouges en boîte, que faire avec des haricots rouges en boîte, faut-il rincer les haricots rouges en conserve, haricots rouges crus toxiques) | Recettes | publié 2026-12-07 → /blog/recettes-haricots-rouges
 - [x] recettes de pommes de terre pas chères (recette pomme de terre pas cher, que faire avec des pommes de terre, combien de pommes de terre par personne, pommes de terre germées) | Recettes | publié 2026-12-08 → /blog/recettes-pommes-de-terre-pas-cheres
+- [x] que faire avec du pain dur (que faire avec du pain rassis, recette pain dur salé, croûtons et chapelure maison, congeler le pain, pain moisi) | Budget | publié 2026-12-09 → /blog/que-faire-avec-du-pain-dur
