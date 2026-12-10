@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675"><rect width="1200" height="675" fill="#f1f6ee"/><rect x="90" y="140" width="1020" height="480" rx="40" fill="#e8f0e9"/>
+<!-- Table -->
+<rect x="130" y="490" width="940" height="60" rx="28" fill="#c98a4b"/><rect x="130" y="530" width="940" height="20" rx="10" fill="#a8713a"/>
+<!-- Cocotte -->
+<g transform="translate(560 470)">
+<rect x="-250" y="-120" width="30" height="22" rx="10" fill="#174c38"/><rect x="220" y="-120" width="30" height="22" rx="10" fill="#174c38"/>
+<path d="M-225 -130 h450 v70 a225 70 0 0 1 -450 0 z" fill="#27ae60"/>
+<ellipse cx="0" cy="-130" rx="225" ry="44" fill="#1f8f4e"/>
+<ellipse cx="0" cy="-128" rx="205" ry="36" fill="#eb5757"/>
+<g fill="#f6efd8" stroke="#e3d6b0" stroke-width="2">
+<ellipse cx="-150" cy="-130" rx="14" ry="9"/><ellipse cx="-110" cy="-142" rx="14" ry="9"/><ellipse cx="-70" cy="-120" rx="14" ry="9"/><ellipse cx="-30" cy="-146" rx="14" ry="9"/><ellipse cx="10" cy="-124" rx="14" ry="9"/><ellipse cx="50" cy="-140" rx="14" ry="9"/><ellipse cx="90" cy="-118" rx="14" ry="9"/><ellipse cx="130" cy="-138" rx="14" ry="9"/><ellipse cx="160" cy="-122" rx="14" ry="9"/><ellipse cx="-120" cy="-112" rx="14" ry="9"/><ellipse cx="40" cy="-108" rx="14" ry="9"/></g>
+<g fill="#f2994a" stroke="#d97f30" stroke-width="3"><circle cx="-90" cy="-128" r="15"/><circle cx="20" cy="-148" r="15"/><circle cx="110" cy="-130" r="15"/><circle cx="-10" cy="-112" r="13"/></g>
+<g fill="#d9a05b"><circle cx="-140" cy="-145" r="5"/><circle cx="-60" cy="-140" r="4"/><circle cx="-40" cy="-128" r="5"/><circle cx="30" cy="-130" r="4"/><circle cx="70" cy="-128" r="5"/><circle cx="140" cy="-150" r="4"/><circle cx="-100" cy="-148" r="4"/><circle cx="80" cy="-150" r="4"/><circle cx="-170" cy="-120" r="4"/><circle cx="170" cy="-134" r="5"/><circle cx="0" cy="-138" r="4"/></g>
+<g fill="#27ae60"><circle cx="-50" cy="-118" r="4"/><circle cx="60" cy="-120" r="4"/><circle cx="120" cy="-146" r="3"/></g>
+</g>
+<!-- Pain -->
+<g transform="translate(940 478)"><rect x="-90" y="-40" width="180" height="40" rx="14" fill="#a8713a"/>
+<g transform="translate(-30 -40)"><path d="M-50 0 v-60 a50 40 0 0 1 100 0 v60 z" fill="#c98a4b"/><path d="M-40 0 v-56 a40 32 0 0 1 80 0 v56 z" fill="#f6e3b8"/></g>
+<g transform="translate(50 -40)"><path d="M-40 0 v-48 a40 32 0 0 1 80 0 v48 z" fill="#c98a4b"/><path d="M-32 0 v-45 a32 26 0 0 1 64 0 v45 z" fill="#f6e3b8"/></g></g>
+<!-- Carotte et ail -->
+<g transform="translate(220 488)"><path d="M-60 -18 l110 -10 a12 12 0 0 1 0 24 z" fill="#f2994a"/><path d="M50 -28 l26 -16 M50 -20 l30 -4" stroke="#27ae60" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(-90 -16)"><path d="M0 -30 c-28 8 -30 40 0 44 c30 -4 28 -36 0 -44 z" fill="#ffffff" stroke="#e3d6b0" stroke-width="3"/><path d="M0 -30 v-12" stroke="#b8d9b0" stroke-width="5" stroke-linecap="round"/></g></g>
+<ellipse cx="600" cy="625" rx="420" ry="12" fill="#174c38" opacity=".06"/>
+<g><rect x="60" y="56" rx="22" height="44" width="130" fill="#174c38"/><text x="82" y="86" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="22" font-weight="700" fill="#d7f369">Recettes</text></g>
+</svg>
