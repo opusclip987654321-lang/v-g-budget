@@ -50,6 +50,7 @@ import dinerEntreAmisVegetarien from './articles/diner-entre-amis-vegetarien';
 import recettesHaricotsRouges from './articles/recettes-haricots-rouges';
 import recettesPommesDeTerrePasCheres from './articles/recettes-pommes-de-terre-pas-cheres';
 import queFaireAvecDuPainDur from './articles/que-faire-avec-du-pain-dur';
+import cassouletVegetarien from './articles/cassoulet-vegetarien';
 
 // Articles du blog : un fichier par article dans ./articles (les 9 premiers datent du 7 octobre 2026),
 // illustration dans public/images/blog/<slug>.svg et .jpg. Ajouter chaque nouvel article à la fin de la liste.
@@ -107,4 +108,5 @@ export const dailyArticles: Article[] = [
   recettesHaricotsRouges,
   recettesPommesDeTerrePasCheres,
   queFaireAvecDuPainDur,
+  cassouletVegetarien,
 ];
