@@ -19,8 +19,17 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] soupe de lentilles corail | Recettes | recette de base, variantes, prix de la portion | hiver
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
-- [ ] steak végétal maison pas cher | Recettes | galettes de lentilles et falafels maison, coût par portion (relier /blog/remplacer-la-viande-pas-cher)
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
+- [ ] recettes avec des oignons pas chères | Recettes | oignon dans plus de 20 recettes du catalogue, oignons caramélisés (riz-lentilles-oignons), conservation sourcée
+- [ ] que faire avec une boîte de tomates | Recettes | tomates en conserve du catalogue, prix de la boîte, sauces de base
+- [ ] recettes de semoule pas chères | Recettes | semoule, couscous et falafels du catalogue, quantité par personne
+- [ ] recettes d’épinards pas chères | Recettes | épinards (poêlée aux pois chiches), prix au kilo, frais ou surgelés
+- [ ] harira végétarienne | Recettes | soupe marocaine aux pois chiches et lentilles du catalogue, coût par portion | hiver
+- [ ] recette lentilles et champignons | Recettes | poêlée forestière du catalogue, champignons de Paris, prix
+- [ ] recettes avec du lait de coco pas chères | Recettes | curry corail et curry de courge du catalogue, que faire du reste de la brique
+- [ ] nouilles de riz recette facile | Recettes | nouilles à la cacahuète du catalogue, cuisson, prix
+- [ ] recettes de flocons d’avoine salées | Recettes | flocons comme liant (galettes), prix au kilo, lien /blog/galettes-de-lentilles
+- [ ] repas chaud pas cher pour l’hiver | Budget | soupes et mijotés du catalogue, coût par portion, lien /blog/menu-vegetarien-hiver | hiver
 
 ## Publiés
 
@@ -68,3 +77,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] que faire avec du pain dur (que faire avec du pain rassis, recette pain dur salé, croûtons et chapelure maison, congeler le pain, pain moisi) | Budget | publié 2026-12-09 → /blog/que-faire-avec-du-pain-dur
 - [x] cassoulet végétarien pas cher (cassoulet végétal, cassoulet vegan, par quoi remplacer la saucisse, cassoulet sans four, congeler un cassoulet) | Recettes | publié 2026-12-10 → /blog/cassoulet-vegetarien
 - [x] recettes avec des carottes pas chères (que faire avec des carottes, recette carotte pas cher, combien de carottes par personne, conserver les carottes, carottes molles) | Recettes | publié 2026-12-11 → /blog/recettes-carottes-pas-cheres
+- [x] galettes de lentilles (steak végétal maison pas cher, galette de lentilles sans œuf, steak de lentilles, galettes qui se cassent, congeler) | Recettes | publié 2026-12-12 → /blog/galettes-de-lentilles
