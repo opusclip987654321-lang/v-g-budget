@@ -52,6 +52,7 @@ import recettesPommesDeTerrePasCheres from './articles/recettes-pommes-de-terre-
 import queFaireAvecDuPainDur from './articles/que-faire-avec-du-pain-dur';
 import cassouletVegetarien from './articles/cassoulet-vegetarien';
 import recettesCarottesPasCheres from './articles/recettes-carottes-pas-cheres';
+import galettesDeLentilles from './articles/galettes-de-lentilles';
 
 // Articles du blog : un fichier par article dans ./articles (les 9 premiers datent du 7 octobre 2026),
 // illustration dans public/images/blog/<slug>.svg et .jpg. Ajouter chaque nouvel article à la fin de la liste.
@@ -111,4 +112,5 @@ export const dailyArticles: Article[] = [
   queFaireAvecDuPainDur,
   cassouletVegetarien,
   recettesCarottesPasCheres,
+  galettesDeLentilles,
 ];
