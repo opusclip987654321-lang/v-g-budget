@@ -20,7 +20,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
-- [ ] recettes avec des oignons pas chères | Recettes | oignon dans plus de 20 recettes du catalogue, oignons caramélisés (riz-lentilles-oignons), conservation sourcée
 - [ ] que faire avec une boîte de tomates | Recettes | tomates en conserve du catalogue, prix de la boîte, sauces de base
 - [ ] recettes de semoule pas chères | Recettes | semoule, couscous et falafels du catalogue, quantité par personne
 - [ ] recettes d’épinards pas chères | Recettes | épinards (poêlée aux pois chiches), prix au kilo, frais ou surgelés
@@ -78,3 +77,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] cassoulet végétarien pas cher (cassoulet végétal, cassoulet vegan, par quoi remplacer la saucisse, cassoulet sans four, congeler un cassoulet) | Recettes | publié 2026-12-10 → /blog/cassoulet-vegetarien
 - [x] recettes avec des carottes pas chères (que faire avec des carottes, recette carotte pas cher, combien de carottes par personne, conserver les carottes, carottes molles) | Recettes | publié 2026-12-11 → /blog/recettes-carottes-pas-cheres
 - [x] galettes de lentilles (steak végétal maison pas cher, galette de lentilles sans œuf, steak de lentilles, galettes qui se cassent, congeler) | Recettes | publié 2026-12-12 → /blog/galettes-de-lentilles
+- [x] que faire avec des oignons (recette avec des oignons, recette oignon pas cher, oignons caramélisés, combien d’oignon par personne, conserver les oignons) | Recettes | publié 2026-12-13 → /blog/que-faire-avec-des-oignons
