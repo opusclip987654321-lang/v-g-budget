@@ -20,7 +20,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
-- [ ] que faire avec une boîte de tomates | Recettes | tomates en conserve du catalogue, prix de la boîte, sauces de base
 - [ ] recettes de semoule pas chères | Recettes | semoule, couscous et falafels du catalogue, quantité par personne
 - [ ] recettes d’épinards pas chères | Recettes | épinards (poêlée aux pois chiches), prix au kilo, frais ou surgelés
 - [ ] harira végétarienne | Recettes | soupe marocaine aux pois chiches et lentilles du catalogue, coût par portion | hiver
@@ -78,3 +77,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] recettes avec des carottes pas chères (que faire avec des carottes, recette carotte pas cher, combien de carottes par personne, conserver les carottes, carottes molles) | Recettes | publié 2026-12-11 → /blog/recettes-carottes-pas-cheres
 - [x] galettes de lentilles (steak végétal maison pas cher, galette de lentilles sans œuf, steak de lentilles, galettes qui se cassent, congeler) | Recettes | publié 2026-12-12 → /blog/galettes-de-lentilles
 - [x] que faire avec des oignons (recette avec des oignons, recette oignon pas cher, oignons caramélisés, combien d’oignon par personne, conserver les oignons) | Recettes | publié 2026-12-13 → /blog/que-faire-avec-des-oignons
+- [x] que faire avec une boîte de tomates (recette tomates concassées, recette avec tomates en conserve, reste de tomates concassées, boîte de tomates ouverte frigo) | Recettes | publié 2026-12-14 → /blog/que-faire-avec-une-boite-de-tomates
