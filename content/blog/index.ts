@@ -55,6 +55,7 @@ import recettesCarottesPasCheres from './articles/recettes-carottes-pas-cheres';
 import galettesDeLentilles from './articles/galettes-de-lentilles';
 import queFaireAvecDesOignons from './articles/que-faire-avec-des-oignons';
 import queFaireAvecUneBoiteDeTomates from './articles/que-faire-avec-une-boite-de-tomates';
+import soupeDeLentillesCorail from './articles/soupe-de-lentilles-corail';
 
 // Articles du blog : un fichier par article dans ./articles (les 9 premiers datent du 7 octobre 2026),
 // illustration dans public/images/blog/<slug>.svg et .jpg. Ajouter chaque nouvel article à la fin de la liste.
@@ -117,4 +118,5 @@ export const dailyArticles: Article[] = [
   galettesDeLentilles,
   queFaireAvecDesOignons,
   queFaireAvecUneBoiteDeTomates,
+  soupeDeLentillesCorail,
 ];

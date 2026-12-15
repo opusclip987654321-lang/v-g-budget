@@ -16,7 +16,6 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [ ] résolutions : manger mieux sans dépenser plus | Budget | idées simples pour janvier | fin décembre-janvier
 - [ ] pois cassés : recettes pas chères | Recettes | soupe et purée, prix au kilo, cuisson sans trempage | hiver
 - [ ] gratin de légumes sans viande pas cher | Recettes | légumes d'hiver, béchamel simple, coût par portion | hiver
-- [ ] soupe de lentilles corail | Recettes | recette de base, variantes, prix de la portion | hiver
 - [ ] protéines végétales pas chères | Nutrition | prix pour 20 g de protéines selon la source (source officielle des teneurs), lien avec /blog/proteines-vegetales
 - [ ] budget courses 1 personne par mois | Budget | repère Insee sourcé, exemple de dîners du site, sans garantie d'économie (lien /blog/budget-courses-couple-par-mois)
 - [ ] vitamine B12 végétarien | Nutrition | repères Anses et Manger Bouger seulement, avis médical, aucune promesse ; lien vers /blog/fer-vegetarien
@@ -78,3 +77,4 @@ Format : `- [ ] requête visée | catégorie | angle | période (facultatif)`. P
 - [x] galettes de lentilles (steak végétal maison pas cher, galette de lentilles sans œuf, steak de lentilles, galettes qui se cassent, congeler) | Recettes | publié 2026-12-12 → /blog/galettes-de-lentilles
 - [x] que faire avec des oignons (recette avec des oignons, recette oignon pas cher, oignons caramélisés, combien d’oignon par personne, conserver les oignons) | Recettes | publié 2026-12-13 → /blog/que-faire-avec-des-oignons
 - [x] que faire avec une boîte de tomates (recette tomates concassées, recette avec tomates en conserve, reste de tomates concassées, boîte de tomates ouverte frigo) | Recettes | publié 2026-12-14 → /blog/que-faire-avec-une-boite-de-tomates
+- [x] soupe de lentilles corail (soupe lentilles corail facile, soupe lentilles corail carotte, soupe de lentilles turque, combien de lentilles corail par personne, faut-il mixer) | Recettes | publié 2026-12-15 → /blog/soupe-de-lentilles-corail
