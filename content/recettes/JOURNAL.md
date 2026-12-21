@@ -4,6 +4,8 @@ Une ligne par recette, la plus récente en haut : date, identifiant, titre, cat�
 
 Catalogue de départ (6 octobre 2026) : 24 recettes, voir `lib/catalog.ts`.
 
+- 2026-12-21 · `boulettes-haricots-blancs` · Boulettes de haricots blancs, sauce tomate et pâtes · Poêlées · 1,10 € par portion · cuisinier 8,5/10, relecteur 9/10
+- 2026-12-21 · `bol-riz-chou-pois-chiches` · Bol de riz au chou sauté et aux pois chiches · Bols · 1,26 € par portion · cuisinier 8/10, relecteur 9,5/10
 - 2026-12-14 · `soupe-lentilles-corail-citron` · Soupe de lentilles corail à la tomate et au citron · Soupes · 1,05 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-12-14 · `pates-epinards-haricots` · Pâtes crémeuses aux épinards et aux haricots blancs · Pâtes · 1,05 € par portion · cuisinier 8/10, relecteur 9/10
 - 2026-12-07 · `cassoulet-vegetal` · Cassoulet végétal aux haricots blancs · Mijotés · 1,25 € par portion · cuisinier 8/10, relecteur 9/10
