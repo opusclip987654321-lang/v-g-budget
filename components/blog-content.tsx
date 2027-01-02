@@ -36,9 +36,19 @@ function Video({ id, title, channel }: { id: string; title: string; channel: str
   </figure>;
 }
 
-export function BlogContent({ body }: { body: string }) {
+// middle : bloc inséré au milieu de l'article, juste avant le titre « ## » du milieu (encadré PDF gratuit, lib/pdf-offre.ts).
+export function BlogContent({ body, middle }: { body: string; middle?: ReactNode }) {
   const blocks = body.trim().split(/\n\s*\n/);
+  const h2 = blocks.flatMap((b, n) => b.trim().startsWith('## ') ? [n] : []);
+  const at = middle ? h2[Math.max(1, Math.floor(h2.length / 2))] ?? blocks.length : -1;
   return <>{blocks.map((raw, n) => {
+    const block = render(raw, n);
+    return n === at ? <Fragment key={n}>{middle}{block}</Fragment> : block;
+  })}{at === blocks.length && middle}</>;
+}
+
+function render(raw: string, n: number) {
+  {
     const b = raw.trim();
     const lines = b.split('\n').map(l => l.trim());
     if (b.startsWith('### ')) return <h3 key={n} id={anchor(b.slice(4))}>{inline(b.slice(4))}</h3>;
@@ -60,5 +70,5 @@ export function BlogContent({ body }: { body: string }) {
       return <div key={n} className="blog-table"><table><thead><tr>{rows[0].map((c, i) => <th key={i} scope="col">{inline(c)}</th>)}</tr></thead><tbody>{rows.slice(1).map((r, i) => <tr key={i}>{r.map((c, j) => j ? <td key={j}>{inline(c)}</td> : <th key={j} scope="row">{inline(c)}</th>)}</tr>)}</tbody></table></div>;
     }
     return <p key={n}>{lines.map((l, i) => <Fragment key={i}>{i > 0 && ' '}{inline(l)}</Fragment>)}</p>;
-  })}</>;
+  }
 }

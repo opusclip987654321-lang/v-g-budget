@@ -5,6 +5,7 @@ import { addDay, blankState, generatePlan, monday, money, shopping, totals } fro
 import { findRecipe, portionCost, recipePath } from '@/lib/seo';
 import { FOUNDER_PRICE_LABEL } from '@/lib/pricing';
 import { parisNow } from '@/lib/instagram';
+import { parisDay } from '@/lib/stats';
 
 const parisWeekday = (date = new Date()) => new Date(`${parisNow(date).date}T12:00:00Z`).getUTCDay();
 
@@ -54,5 +55,18 @@ export async function bilanMenu() {
   const sources = (await db().prepare("SELECT IFNULL(source,'inconnue') AS source, COUNT(*) AS n FROM menu_abonnes WHERE confirmed_at IS NOT NULL GROUP BY 1 ORDER BY n DESC LIMIT 10").all<{ source: string; n: number }>()).results;
   // Adresses laissées pour recevoir le menu en PDF (components/menu-pdf-form.tsx), confirmées ou non.
   const pdf = await db().prepare("SELECT COUNT(*) AS n FROM menu_abonnes WHERE source LIKE 'pdf%'").first<{ n: number }>();
-  return { demandes: row?.demandes ?? 0, abonnes: row?.abonnes ?? 0, desinscrits: row?.desinscrits ?? 0, pdf: pdf?.n ?? 0, sources };
+  return { demandes: row?.demandes ?? 0, abonnes: row?.abonnes ?? 0, desinscrits: row?.desinscrits ?? 0, pdf: pdf?.n ?? 0, sources, encadre_pdf: await encadrePdf() };
+}
+
+// Entonnoir de l'encadré PDF (lib/pdf-offre.ts) sur 28 jours, page par page : visiteurs qui l'ont vu à l'écran,
+// qui ont cliqué sur « Recevoir le PDF », qui ont laissé leur adresse (un visiteur compte une fois par jour).
+async function encadrePdf() {
+  const since = parisDay(new Date(Date.now() - 27 * 86400000));
+  const rows = (await db().prepare("SELECT IFNULL(detail,'inconnue') AS page, name, COUNT(DISTINCT day||visitor) AS n FROM events WHERE name IN ('pdf_vu','pdf_clic','pdf_adresse') AND day>=? GROUP BY 1,2").bind(since).all<{ page: string; name: string; n: number }>()).results;
+  const pages = [...new Set(rows.map(r => r.page))].map(page => {
+    const n = (name: string) => rows.find(r => r.page === page && r.name === name)?.n ?? 0;
+    return { page, vus: n('pdf_vu'), clics: n('pdf_clic'), adresses: n('pdf_adresse') };
+  }).sort((a, b) => b.vus - a.vus);
+  const sum = (k: 'vus' | 'clics' | 'adresses') => pages.reduce((s, p) => s + p[k], 0);
+  return { depuis: since, vus: sum('vus'), clics: sum('clics'), adresses: sum('adresses'), pages };
 }

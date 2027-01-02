@@ -6,6 +6,8 @@ import { money } from '@/lib/planner';
 import { PRICE_SOURCE } from '@/lib/pricing';
 import { findRecipe, ldScript, portionCost, publicOrigin, recipeImage, recipeIngredients, recipeLd, recipePath, recipeSteps } from '@/lib/seo';
 import { Cta, PublicShell, RecipeCard } from '@/components/public-shell';
+import { MenuPdfForm } from '@/components/menu-pdf-form';
+import { hasPdfOffre, pdfOffre } from '@/lib/pdf-offre';
 
 type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -32,6 +34,7 @@ export default async function RecipePage({ params }: Props) {
       </div>
       <section><h2>Ingrédients pour 2 personnes</h2><ul className="pub-ingredients">{recipeIngredients(recipe).map(i => <li key={i.name}><span>{i.name}</span><span>{i.amount}</span></li>)}</ul></section>
       <section><h2>Préparation</h2><ol className="pub-steps">{recipeSteps(recipe).map((s, n) => <li key={n}>{s}</li>)}</ol>{recipe.tip && <p className="pub-tip"><strong>Astuce :</strong> {recipe.tip}</p>}</section>
+      {hasPdfOffre(recipePath(recipe)) && <MenuPdfForm {...pdfOffre()} />}
       <Cta lead="Ajoutez cette recette à vos menus de la semaine." />
       <section><h2>D’autres recettes pour varier vos dîners</h2><ul className="pub-grid">{others.map(r => <li key={r.id}><RecipeCard id={r.id} /></li>)}</ul></section>
     </article>
