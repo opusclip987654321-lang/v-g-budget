@@ -5,7 +5,8 @@ import { db } from '@/lib/server';
 // empreinte du visiteur (adresse IP + navigateur + jour, hachés avec AUTH_SECRET).
 // L'empreinte change chaque jour : on compte des visiteurs par jour sans pouvoir suivre
 // quelqu'un d'un jour à l'autre, et aucune adresse IP n'est conservée.
-export const EVENTS = ['visite', 'semaine', 'offre_vue', 'clic_payer', 'connexion_demandee'] as const;
+// pdf_vu, pdf_clic, pdf_adresse : encadré du menu PDF gratuit (lib/pdf-offre.ts), avec la page en détail.
+export const EVENTS = ['visite', 'semaine', 'offre_vue', 'clic_payer', 'connexion_demandee', 'pdf_vu', 'pdf_clic', 'pdf_adresse'] as const;
 export type EventName = typeof EVENTS[number];
 const BOTS = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|embedly|monitor|curl|wget|python|node-fetch|axios/i;
 
