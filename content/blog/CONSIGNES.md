@@ -1,6 +1,6 @@
-# Blog VégéBudget : consignes de l'article quotidien
+# Blog VégéBudget : consignes des articles
 
-Un article par jour : un agent SEO étudie la concurrence et prépare un plan, un rédacteur écrit, puis l'agent SEO et un copywriter relisent (deux agents séparés, voulus par louis le 15/10/2026), et un relecteur de français passe en dernier (voulu par louis le 15/10/2026). Deux objectifs, dans cet ordre :
+Deux articles par semaine, le mardi et le vendredi (choix de Walid du 02/01/2027 ; un par jour du 15/10 au 15/12/2026) : un agent SEO étudie la concurrence et prépare un plan, un rédacteur écrit, puis l'agent SEO et un copywriter relisent (deux agents séparés, voulus par louis le 15/10/2026), et un relecteur de français passe en dernier (voulu par louis le 15/10/2026). Deux objectifs, dans cet ordre :
 1. **Amener le plus de lecteurs** : être trouvé sur Google et cité par les assistants IA (ChatGPT, Perplexity, Gemini).
 2. **Transformer ces lecteurs en clients** : qu'ils cliquent sur « Créer mes menus gratuitement », puis passent à Premium (4,99 € par mois, ou offre fondateur 19 € par an pour les 100 premiers).
 
